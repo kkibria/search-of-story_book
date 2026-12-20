@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">In Search of a Story — Khan Kibria</title>
+  <desc id="desc">A cream and deep teal book cover. An amber thread winds among unfinished pages, suggesting a writer's continuing journey.</desc>
+  <rect width="1200" height="630" fill="#f6f1e6"/>
+  <path d="M790 0H1200V630H790Z" fill="#163f40"/>
+  <path d="M790 0C740 160 830 280 778 424C750 510 777 570 790 630" fill="none" stroke="#dacfb9" stroke-width="2"/>
+  <g fill="none" stroke="#efeadb" stroke-width="2">
+    <rect x="876" y="92" width="174" height="118" rx="4" transform="rotate(-9 963 151)" opacity=".6"/>
+    <rect x="936" y="254" width="164" height="124" rx="4" transform="rotate(8 1018 316)" opacity=".75"/>
+    <rect x="842" y="432" width="165" height="112" rx="4" transform="rotate(-6 924 488)" opacity=".4"/>
+  </g>
+  <g fill="none" stroke="#f6f1e6" stroke-width="2" opacity=".28" stroke-linecap="round">
+    <path d="M898 128L999 112M903 149L986 136M907 171L1010 154"/>
+    <path d="M962 292L1066 307M959 314L1044 326M956 337L1054 351"/>
+    <path d="M865 472L960 462M867 494L940 486"/>
+  </g>
+  <path d="M808 565C1084 572 1106 458 1002 417C894 373 840 318 907 252C960 201 1111 227 1107 137C1106 93 1070 70 1032 55" fill="none" stroke="#dfac60" stroke-width="5" stroke-linecap="round"/>
+  <path d="M906 252C834 203 825 149 858 109" fill="none" stroke="#dfac60" stroke-width="2" stroke-dasharray="5 9" opacity=".65"/>
+  <circle cx="1032" cy="55" r="6" fill="#dfac60"/>
+  <g fill="#163f40">
+    <text x="76" y="94" font-family="Helvetica, Arial, sans-serif" font-size="22" letter-spacing="3">KHAN KIBRIA</text>
+    <g font-family="Georgia, 'Times New Roman', serif" font-size="92">
+      <text x="70" y="255">In Search</text>
+      <text x="70" y="359">of a Story</text>
+    </g>
+    <text x="76" y="431" font-family="Helvetica, Arial, sans-serif" font-size="27">A writer’s journey, still unfolding.</text>
+    <path d="M76 509H140" stroke="#b7833b" stroke-width="3"/>
+    <text x="76" y="555" font-family="Helvetica, Arial, sans-serif" font-size="16" letter-spacing="3">AN EVOLVING BOOK</text>
+  </g>
+</svg>
