@@ -1,0 +1,30 @@
+/* Imagined story fragments are distinct from the author's commentary. */
+.content blockquote.imagined-thought {
+    margin: 1.7em 0;
+    padding: 0.6em 1.2em;
+    border-inline-start: 3px solid var(--quote-border);
+    background: var(--quote-bg);
+    color: var(--fg);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.15em;
+    line-height: 1.7;
+}
+
+.content blockquote.imagined-thought p {
+    margin: 0.4em 0;
+}
+
+@media (max-width: 600px) {
+    .content blockquote.imagined-thought {
+        padding-inline: 0.8em;
+        font-size: 1.08em;
+    }
+}
+
+@media print {
+    .content blockquote.imagined-thought {
+        background: transparent;
+        border-inline-start-color: #777;
+        font-size: 1.05em;
+    }
+}
