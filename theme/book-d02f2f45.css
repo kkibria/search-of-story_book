@@ -61,3 +61,45 @@ html.ayu {
     border-radius: 0.3rem;
     box-sizing: border-box;
 }
+
+/* Mermaid comparison: adjacent views on wide screens, stacked on phones. */
+.content .diagram-comparison {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin: 1.5em 0;
+    padding: 1rem;
+    background: #ffffff;
+    border: 1px solid #d9dee7;
+    border-radius: 0.3rem;
+    color: #172033;
+}
+
+.content .diagram-panel {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    min-width: 0;
+}
+
+.content .diagram-label {
+    margin: 0 0 0.75rem;
+    text-align: center;
+    font-weight: 600;
+}
+
+.content .diagram-frame {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.content .diagram-frame img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 600px) {
+    .content .diagram-comparison {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
