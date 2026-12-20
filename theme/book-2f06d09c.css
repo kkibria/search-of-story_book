@@ -53,3 +53,11 @@ html.ayu {
         font-size: 1.05em;
     }
 }
+
+/* The exported diagram uses dark strokes; keep them readable in dark themes. */
+.content img[src$="/story-nodes.svg"] {
+    background: #ffffff;
+    padding: 0.75rem;
+    border-radius: 0.3rem;
+    box-sizing: border-box;
+}
