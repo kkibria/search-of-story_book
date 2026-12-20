@@ -1,0 +1,421 @@
+<!DOCTYPE HTML>
+<html lang="en" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>In Search of a Story</title>
+        <meta name="robots" content="noindex">
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="favicon-8114d1fc.png">
+        <link rel="stylesheet" href="css/variables-8adf115d.css">
+        <link rel="stylesheet" href="css/general-2459343d.css">
+        <link rel="stylesheet" href="css/chrome-ae938929.css">
+        <link rel="stylesheet" href="css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "searchindex-fc42c1f4.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="toc-a3803287.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">In Search of a Story</h1>
+
+                    <div class="right-buttons">
+                        <a href="print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="in-search-of-a-story"><a class="header" href="#in-search-of-a-story">In Search of a Story</a></h1>
+<p>I have been trying to find my way into writing stories for a long time. That search has taken me into questions about imagination, the shape of a story, and the tools that might help me discover what I want to write.</p>
+<p>This book is an account of that search as it continues. I do not have a finished method to offer. I have ideas, experiments, frustrations, and moments when something that had become complicated suddenly seems clear again.</p>
+<p>Technology enters the account because I keep trying to build something that will help. Along the way, I have explored ideas under the names Story Studio and Storycraft. The names are less important than the question behind them: can a tool help me think more freely while I am discovering a story?</p>
+<p>That question has led me down some long paths. Sometimes I have become absorbed in how to represent a story and lost touch with how I wanted to create one. Sometimes a conversation has helped me notice that I was asking the wrong thing of the tool—or allowing the tool to ask the wrong thing of me.</p>
+<p>I am writing for people who recognize the difficulty of turning an impulse into a story. You may be comfortable with technology without wanting to read software designs. Where a picture can make an idea clearer, I will use one. Where a technical term helps, I will explain what it means for the writer.</p>
+<p>The chapters begin with fragments of imagination, follow my interest in shape, and reach the point where I am reconsidering what a useful creative environment might be. They follow a thread of thought rather than a complete chronology. There are still stretches of the journey to add.</p>
+<h2 id="a-book-that-is-still-taking-shape"><a class="header" href="#a-book-that-is-still-taking-shape">A book that is still taking shape</a></h2>
+<p>I am sharing this book while both the journey and the telling of it are still unfolding. What you are reading is a work in progress. Chapters may be expanded, rewritten, moved, or replaced as I revisit earlier attempts and continue with new ones. Even the shape of the book may change.</p>
+<p>I am gathering old conversations with a frontier AI model and screenshots from earlier versions of the tools—versions that did not quite solve the problems I was struggling with. As I work through them, I will bring more of those attempts into the book: what I hoped would happen, what got in the way, and what led me to try something else.</p>
+<p>There is more to come in future chapters. Some additions will carry the journey forward; others will return to parts I have only touched on here. You do not need those future chapters to begin reading, but if you return later, you may find a different route through the story.</p>
+<p>For now, the place to begin is with a story that has not yet decided what it is.</p>
+<div style="break-before: page; page-break-before: always;"></div>
+<h1 id="a-story-before-the-story"><a class="header" href="#a-story-before-the-story">A Story Before the Story</a></h1>
+<p>Imagine walking beside the ocean. You are not outlining a novel. You are not even sure you are working. A small story begins to take shape.</p>
+<p>There is a young prince whose mother has died. His father marries again. The prince cannot find a comfortable place in this changed family. One night, a beautiful girl arrives in a magical carriage. He thinks he has dreamed of her. Later, he discovers that her visit was real and leaves the palace to search for her.</p>
+<p>There is something here, although much of it remains unknown.</p>
+<p>On another walk, another possibility arrives. Perhaps the girl has been visiting the prince in his sleep for years. She already loves him, long before he knows she exists. Perhaps she is a witch. Perhaps their happiness ends almost as soon as they find it: lightning strikes and kills her.</p>
+<p>These are possibilities within a working example, not a settled plot. But notice what a possible ending does. It reaches backwards. The visits become different. The carriage becomes different. The prince’s earlier loneliness takes on another meaning.</p>
+<p>The next thought might concern the girl’s life. Or the prince’s mother. Or something entirely unrelated.</p>
+<h2 id="something-worth-keeping"><a class="header" href="#something-worth-keeping">Something worth keeping</a></h2>
+<p>This example captures a difficulty I keep returning to. An idea can be worth preserving before I know what it is for.</p>
+<p>A musician can sing a few notes into a phone without first deciding which song they belong to. Story material deserves the same freedom. A place, a line of dialogue, an uncomfortable silence, or an image of someone waiting can exist before there is a project ready to receive it.</p>
+<p>Consider an abandoned railway station. An old man returns to the same tree every evening, apparently waiting for someone.</p>
+<p>Does he belong in the prince’s story? I do not know. Making that decision is unnecessary at the moment the image appears.</p>
+<p>In the Storycraft proposal, I called these fragments <em>sticky notes</em>. The name is deliberately ordinary. A note can be a sentence or several paragraphs. It does not have to introduce itself as a character, an event, or a setting. It can contain several of those things at once.</p>
+<p>If I must classify an idea before I can save it, I have already been interrupted.</p>
+<h2 id="where-the-next-thought-happens"><a class="header" href="#where-the-next-thought-happens">Where the next thought happens</a></h2>
+<p>On a walk, I might want to speak a thought and leave it there. At a desk, I might want to compare it with older notes, change it, or see whether several fragments belong together. These are different moments in the same activity.</p>
+<p>I do not want an idea to wait until I am sitting in the right place, with the right document open.</p>
+<p>Nor do I want every saved fragment to become an obligation. Some may remain unused. Some may meet each other years later. Some may matter only because writing them down made room for the next thought.</p>
+<p>But collecting fragments leaves another question. When a story begins to emerge from them, what gives it its particular character?</p>
+<div style="break-before: page; page-break-before: always;"></div>
+<h1 id="what-i-mean-by-shape"><a class="header" href="#what-i-mean-by-shape">What I Mean by Shape</a></h1>
+<p>In one conversation, I put the thought bluntly:</p>
+<blockquote>
+<p>One thing I have concluded that the shape is what gives the character not the choice of final words.</p>
+</blockquote>
+<p>That is a strong claim. It names the intuition that keeps pulling me back to this work. It also leaves a great deal to explain.</p>
+<p>By <em>shape</em>, I mean something about how the parts of a story work together: what follows what, what changes the meaning of something earlier, what is withheld, and how an emotional movement becomes an experience for the reader.</p>
+<p>A sentence such as <em>anxiety becomes hope</em> has almost no story detail. There is no character, place, or event. Yet it suggests a movement I can begin to imagine.</p>
+<p>One realization might involve an anxious person receiving reassurance. Another might let the person try and fail, then discover a possibility within the failure. Both arrive at hope. The route matters.</p>
+<h2 id="the-same-feeling-different-experiences"><a class="header" href="#the-same-feeling-different-experiences">The same feeling, different experiences</a></h2>
+<p>Suppose I want to convey grief.</p>
+<p>I could name the grief and explain its cause. I could show someone laying a second cup on the table before remembering that nobody will use it. I could begin with a happy memory and let an ordinary detail in the present make that memory painful.</p>
+<p>These are illustrative alternatives. They are not quotations from particular books. They help me see why a summary of an emotion is different from the experience of encountering it in a story.</p>
+<p><img src="images/ways-to-convey-grief.svg" alt="Three ways to convey grief: state and explain it; show a habitual action and an absence; or introduce a happy memory followed by a painful present detail."></p>
+<p><em>The subject can remain the same while the reader’s path through it changes.</em></p>
+<p>A plot summary may tell me what happened while losing much of what interested me in the telling. That is part of the difficulty in finding a useful description of shape. If I remove too much, I preserve only a label. If I keep everything, I have merely copied the story.</p>
+<h2 id="what-translation-reinforced"><a class="header" href="#what-translation-reinforced">What translation reinforced</a></h2>
+<p>My interest in shape preceded my translation of Haruki Murakami. In a conversation with a frontier AI model, I corrected the order explicitly:</p>
+<blockquote>
+<p>And this was long before I translated haruki. But haruki translation reinforceed the value of shape</p>
+</blockquote>
+<p>The important point for me was that the language and the choice of words could change while something recognizable might remain.</p>
+<p>I will return to the translation experience in a later chapter. Here, what matters is the order: the interest in shape was already there, and translating reinforced it.</p>
+<p>For now, the experience reinforces a question rather than settling an argument. What survives a substantial change in language? The sequence of observations? The rhythm of revelation? Images, relationships, a particular way of turning from the ordinary towards the strange?</p>
+<p>I cannot simply declare that all of this is shape and consider the matter explained. I need ways of looking at it.</p>
+<h2 id="two-shapes-to-keep-in-view"><a class="header" href="#two-shapes-to-keep-in-view">Two shapes to keep in view</a></h2>
+<p>There is the shape of what happens, and there is the shape of how someone encounters it.</p>
+<p>A character discovers something, becomes frightened, and leaves. I could present those events in that order. I could also begin with the departure and let the reader wait for an explanation.</p>
+<p>The events remain the same. The reader’s experience changes.</p>
+<p>This distinction becomes important throughout the journey. I want to work with the developing story, but I also want to work with the experience I am making for someone else. A tool that gives me only one of those views leaves something out.</p>
+<div style="break-before: page; page-break-before: always;"></div>
+<h1 id="when-the-tool-changed-my-thinking"><a class="header" href="#when-the-tool-changed-my-thinking">When the Tool Changed My Thinking</a></h1>
+<p>In a conversation with a frontier AI model, I tried to explain how far the work had drifted from my original idea.</p>
+<blockquote>
+<p>So thats what I was thinking originally. But then we started moving into a flat view of nodes, grouping them etc. at some point I realized that we moved far away from original abstraction.</p>
+</blockquote>
+<p>A <em>node</em> is just a piece of the developing story represented on screen. It might stand for an emotional movement, a scene, or a smaller detail. The technical word is less important than what I expected to do with it.</p>
+<p>I wanted to begin with something meaningful, even if it was broad, and discover how to give it form.</p>
+<p>Instead, I found myself working with pieces and grouping them. That sounds close to the same thing. For a while, I managed to make it feel close enough.</p>
+<h2 id="a-folder-and-an-intention"><a class="header" href="#a-folder-and-an-intention">A folder and an intention</a></h2>
+<p>Imagine putting several notes into a folder called <em>The Prince and the Girl</em>.</p>
+<p>The folder tells me where I have put those notes. It need not tell me why those particular moments create a convincing relationship.</p>
+<p>Now imagine a broader sketch:</p>
+<blockquote>
+<p>They learn to trust each other, although she cannot explain her visits.</p>
+</blockquote>
+<p>If I develop that sketch into an encounter, a moment of happiness, a refusal to answer, and a decision to stay, the smaller pieces are doing something together. I can ask whether they make the trust believable. I can replace one of them and see what changes.</p>
+<p>That was the distinction I had been trying to preserve. Organizing pieces can be useful, but I also wanted to discover the pieces through the larger meaning they might realize.</p>
+<h2 id="keeping-the-missing-idea-in-my-head"><a class="header" href="#keeping-the-missing-idea-in-my-head">Keeping the missing idea in my head</a></h2>
+<p>My next remark was more personal:</p>
+<blockquote>
+<p>So I bent my outlook mentally providing mapping, for a while it kept brain alive, but the natural creative flow got disrupted. I had start with constraints right from get go</p>
+</blockquote>
+<p>I was carrying an interpretation in my head that the tool was no longer making available to me. I could continue working, but I had to translate my thoughts into the tool’s terms.</p>
+<p>A <em>constraint</em> here means a relationship or condition I want the story to respect. Perhaps a confrontation must happen before a secret is revealed. Perhaps a character must misunderstand a gesture. These can be productive decisions. The difficulty was having to confront them before I had found the larger movement I wanted.</p>
+<p>The tool could hold pieces of a story. That did not mean I could think naturally while putting those pieces there.</p>
+<h2 id="a-difficulty-in-the-other-direction"><a class="header" href="#a-difficulty-in-the-other-direction">A difficulty in the other direction</a></h2>
+<p>The Storycraft proposal describes another concern: beginning with one abstract root could itself feel restrictive. A writer may arrive with a scene in the middle, an ending, or several unrelated fragments.</p>
+<p>Both concerns matter. I want to keep that tension visible as I return to the earlier attempts and tell their stories in more detail.</p>
+<p>Sometimes I want to start with a broad intention and work inwards. Sometimes I want to collect fragments and see what they become. A tool that makes either approach compulsory interrupts the other.</p>
+<p>The lesson I take from these passages is about freedom of movement. I need to approach the story at the level where my thought happens to be—and move when the next thought takes me somewhere else.</p>
+<div style="break-before: page; page-break-before: always;"></div>
+<h1 id="letting-a-story-take-shape"><a class="header" href="#letting-a-story-take-shape">Letting a Story Take Shape</a></h1>
+<p>The example I kept returning to was simple: begin with a broad idea, open it, and discover smaller ideas inside it.</p>
+<p><em>Anxiety becomes hope</em> might become <em>growing anxiety</em> and <em>unexpected hope</em>. Each of those might open further. I could stay with a broad description on one side while developing a particular moment on the other.</p>
+<p><img src="images/discovering-shape.svg" alt="Anxiety becomes hope opens into growing anxiety and unexpected hope, with smaller moments inside each and connections between the branches."></p>
+<p><em>A diagram from the conversation about this idea. The boxes show levels of detail; the lines across branches suggest relationships that an outline alone would miss.</em></p>
+<p>I reached for an analogy from chip design. A large block can have a meaning before its internal detail is visible. Opening the block reveals smaller parts. Connections can run between parts in different branches.</p>
+<p>The analogy helped me explain the idea. A writer need only recognize the everyday experience underneath it: I can know what a scene should accomplish before I know precisely what happens in it.</p>
+<h2 id="detail-where-i-need-it"><a class="header" href="#detail-where-i-need-it">Detail where I need it</a></h2>
+<p>Suppose I am exploring the prince’s growing trust in the girl. I may know one particular exchange very clearly. I may have no idea how their first meeting works.</p>
+<p>I want to develop the exchange without filling in everything around it first.</p>
+<p>Nor does opening a broad idea have to mean asking for a longer paragraph. I might want three smaller moments that realize it, or several different arrangements to consider. One arrangement may depend on a misunderstanding. Another may depend on a shared risk.</p>
+<p>If a new scene changes what I think the whole relationship means, I should be able to revise the broader sketch too. The first description was a place to begin thinking.</p>
+<h2 id="the-line-between-two-moments"><a class="header" href="#the-line-between-two-moments">The line between two moments</a></h2>
+<p>A detail introduced early may acquire meaning much later. A secret in one part of the story can determine what is possible in a confrontation elsewhere.</p>
+<p>These relationships cut across the outline.</p>
+<p>In the conversation, I wanted to be able to make a connection before I knew exactly where it would end. Later, I might discover its participants. Or I might already know which two or three moments belong together and want to connect them directly.</p>
+<p><img src="images/unfinished-connections.svg" alt="Story branches with connections at different levels of detail and an open connection awaiting an endpoint."></p>
+<p><em>An unfinished connection can preserve a question. It need not demand an immediate answer.</em></p>
+<p>There is a difference between a relationship I have not explored, one I have chosen to leave open, and one that contradicts a decision I want to keep. A useful tool would help me see the difference when I need to consider it.</p>
+<h2 id="let-the-picture-do-the-bookkeeping"><a class="header" href="#let-the-picture-do-the-bookkeeping">Let the picture do the bookkeeping</a></h2>
+<p>If I connect two precise moments and then close their larger branches, I still want to see that a relationship exists between those branches.</p>
+<p><img src="images/one-connection-many-views.svg" alt="A connection between detailed story elements appears at broader levels when their branches are collapsed."></p>
+<p><em>The same relationship can be shown at different levels of detail. The intermediate marks belong to the view; I should not have to create them one by one.</em></p>
+<p>These pictures helped me think through what I wanted. Whether a workspace built around them would feel natural to write in was another question.</p>
+<p>I could easily make the picture so complete that I no longer want to look at it. The point of hiding detail is to make room for the thought I am having now.</p>
+<div style="break-before: page; page-break-before: always;"></div>
+<h1 id="possibilities-not-prescriptions"><a class="header" href="#possibilities-not-prescriptions">Possibilities, Not Prescriptions</a></h1>
+<p>Once I began thinking about shapes, another possibility followed. Could I study existing stories and discover how they were made?</p>
+<p>If I could describe their shapes, perhaps I could explore different ways writers had realized a similar intention. Perhaps a familiar emotional movement could become the beginning of something new.</p>
+<p>But that could become a very long research project. I said as much in the conversation.</p>
+<p>I still wanted to try writing.</p>
+<h2 id="a-birthday-card-is-a-useful-comparison"><a class="header" href="#a-birthday-card-is-a-useful-comparison">A birthday card is a useful comparison</a></h2>
+<p>I suggested starting with a few templates. Sometimes I could choose one and change it here and there, as I might begin with a birthday card design. Sometimes I could start with a clean slate. Sometimes browsing many possibilities might help me discover what I wanted.</p>
+<p>A template need not decide the finished work. It gives me something to respond to.</p>
+<p>That response may be <em>yes</em>, <em>no</em>, or <em>something quite different</em>. I may like a relationship between two parts while disliking everything else. I may keep the beginning and replace the rest.</p>
+<p>The distinction I insisted on was that this should stimulate creativity. A collection of recipes alone would not be enough.</p>
+<h2 id="the-suggestion-i-do-not-use"><a class="header" href="#the-suggestion-i-do-not-use">The suggestion I do not use</a></h2>
+<p>The Storycraft proposal calls model-generated possibilities <em>cookies</em>. It is an informal name for something I can sample without committing to it.</p>
+<p>Its wedding example makes the point well. A bride and groom are in love. The wedding is about to begin, but the priest is stuck in traffic. Everyone waits. Suddenly—what?</p>
+<p>A model might suggest an unexpected letter, a visitor, or someone else offering to conduct the ceremony. I might dislike every suggestion and find myself imagining the bride running away instead.</p>
+<p>Why would she leave if she wants to marry the groom?</p>
+<p>In the example, she discovers a tiny heart-shaped tattoo while adjusting her wedding dress. She has no memory of getting it. Her fear carries her out of the wedding before she can explain.</p>
+<p>That is an invented story possibility from the proposal. Its usefulness here is the turn in the writer’s thinking. The idea that matters need not be one the model supplied. Reading the suggestions may have helped it arrive.</p>
+<p>A rejected suggestion can still have contributed something.</p>
+<h2 id="how-different-are-the-choices"><a class="header" href="#how-different-are-the-choices">How different are the choices?</a></h2>
+<p>In the conversation, I imagined asking for a hundred possibilities, saving them, and continuing to explore. The number expressed a desire for room to move. It was not a measured target.</p>
+<p>A hundred choices that all do the same thing with different names would offer very little room. I wanted differences in how events and emotions could work together.</p>
+<p>I also wanted literary substance. But a model saying that an idea resembles a famous book does not establish where the idea came from. Suggestions drawn from a model’s general knowledge and examples checked against actual works are different kinds of material.</p>
+<p>I can begin exploring with suggestions while keeping the larger research question open.</p>
+<p>What I keep should become editable material of my own. What I decline might remain available for another day. Neither action gives the model authority to decide the story.</p>
+<div style="break-before: page; page-break-before: always;"></div>
+<h1 id="the-story-and-the-telling"><a class="header" href="#the-story-and-the-telling">The Story and the Telling</a></h1>
+<p>Return to the wedding. The bride sees the tattoo, becomes frightened, and leaves.</p>
+<p>As the writer, I can hold all three events in mind. The groom sees only the departure. The bride knows what frightened her but does not understand how the mark appeared.</p>
+<p>What should the audience know?</p>
+<p>I could show them the discovery first. They would watch the wedding with a question already forming. Or I could begin with the bride disappearing and withhold the reason until later.</p>
+<p><img src="images/events-and-revelations.svg" alt="The events occur as discovery, fear, and departure. A possible telling presents departure first, then reveals the discovery and fear later."></p>
+<p><em>The upper row follows the events. The lower row shows one possible order of revelation.</em></p>
+<h2 id="an-answer-that-opens-a-question"><a class="header" href="#an-answer-that-opens-a-question">An answer that opens a question</a></h2>
+<p>If the audience first sees the bride run away, her departure creates a mystery. Revealing the tattoo answers the immediate question but opens another: where did it come from?</p>
+<p>That movement interests me. An explanation need not close the story. It can change the kind of uncertainty the reader is living with.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Whose perspective?</th><th>What is known at the departure?</th></tr>
+</thead>
+<tbody>
+<tr><td>The writer</td><td>In this version, the discovery caused her fear and departure.</td></tr>
+<tr><td>The bride</td><td>She saw the tattoo and cannot explain its origin.</td></tr>
+<tr><td>The groom</td><td>She left; he does not know why.</td></tr>
+<tr><td>The audience, if the discovery is withheld</td><td>She left; the reason remains to be revealed.</td></tr>
+</tbody>
+</table>
+</div>
+<p>These differences can be difficult to keep straight as a story grows. A tool might help me inspect them. It should also let me preserve the uncertainty I intend.</p>
+<p>An unanswered question is not automatically a missing piece. Sometimes it is exactly what I am making.</p>
+<h2 id="returning-to-shape"><a class="header" href="#returning-to-shape">Returning to shape</a></h2>
+<p>This is why arranging the facts cannot be the whole task. I also need to consider how the audience meets them.</p>
+<p>A timeline helps me ask whether one event could have caused another. An arrangement of scenes helps me ask what a reader expects, fears, or misunderstands at a particular moment. Both concern the same material.</p>
+<p>I want to be able to move between those ways of seeing the story. But I still need to discover whether making the arrangement visible helps me write, or simply gives me another description to manage.</p>
+<div style="break-before: page; page-break-before: always;"></div>
+<h1 id="still-searching"><a class="header" href="#still-searching">Still Searching</a></h1>
+<p>At the end of that conversation with a frontier AI model, I said:</p>
+<blockquote>
+<p>So let’s give that a try then. See where it goes. We build a shape then start connecting things across. When drill down we have those connections available. We may not bother connecting them right away expand more</p>
+</blockquote>
+<p>That is where I will pause this part of the telling: at the decision to try again, with a clearer sense of what had been getting in the way. The decision is a starting point. Whether the next attempt helps is a story still to tell.</p>
+<h2 id="what-i-want-to-notice-next"><a class="header" href="#what-i-want-to-notice-next">What I want to notice next</a></h2>
+<p>When I return to the work, I want to notice where my attention goes. Am I thinking about the characters and what could happen between them? Or am I translating those thoughts into a structure that keeps pulling me away?</p>
+<p>Can I begin with a fragment when that is what I have, and with a broad movement when that is what interests me? Can I develop one part without completing its neighbors?</p>
+<p>When a model offers possibilities, do they open something in my imagination? Do I find myself choosing among its answers because choosing is easier than continuing to search?</p>
+<p>These questions are useful to me because the earlier drift was not obvious immediately. I found ways to keep working. Only later could I explain how much mental adjustment the work required.</p>
+<h2 id="there-is-more-of-the-journey-to-tell"><a class="header" href="#there-is-more-of-the-journey-to-tell">There is more of the journey to tell</a></h2>
+<p>The chapters so far follow a particular thread: fragments, shape, a tool that changed my thinking, and an attempt to recover the freedom I had wanted.</p>
+<p>There are other stretches still to write. The earlier attempts at stories need their own space. So does the translation experience. I also want to return to the earlier implementations that did not quite solve the problems. Screenshots and the conversations around those attempts will help me show what I was trying to do, what happened, and how it felt to continue or stop.</p>
+<p>More of those accounts will appear in future chapters as I gather and revisit them. They may change the balance, the order, and the content of the chapters already here. They may also change what I think I have learned.</p>
+<p>This book is evolving with that process. The place where it ends today is simply where I have paused writing for now.</p>
+<p>For now, I have a direction to try. I want the next tool, and the next conversation about the tool, to bring me back to the story I am trying to discover.</p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="elasticlunr-ef4e11c1.min.js"></script>
+        <script src="mark-09e88c2c.min.js"></script>
+        <script src="searcher-c2a407aa.js"></script>
+
+        <script src="clipboard-1626706a.min.js"></script>
+        <script src="highlight-abc7f01d.js"></script>
+        <script src="book-a0b12cfe.js"></script>
+
+        <!-- Custom JS scripts -->
+
+        <script>
+        window.addEventListener('load', function() {
+            window.setTimeout(window.print, 100);
+        });
+        </script>
+
+
+    </div>
+    </body>
+</html>

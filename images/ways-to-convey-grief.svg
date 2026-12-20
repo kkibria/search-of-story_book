@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="495" viewBox="0 0 760 495" role="img" aria-labelledby="title desc">
+<title id="title">Different paths to a feeling</title><desc id="desc">Three illustrative arrangements for conveying grief. Read each row from left to right.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#4b5563"/></marker></defs>
+<rect width="760" height="495" rx="12" fill="#faf8f2"/>
+<g font-family="system-ui, sans-serif" fill="#202c36">
+<text x="24" y="30" font-size="17" font-weight="600">Name the feeling</text>
+<rect x="24.0" y="50" width="341.0" height="72" rx="8" fill="#e4efec" stroke="#53766d"/>
+<text x="194.5" y="86" text-anchor="middle" font-size="16">Grief is stated</text>
+<path d="M369.0 86 H391.0" fill="none" stroke="#4b5563" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="395.0" y="50" width="341.0" height="72" rx="8" fill="#e4efec" stroke="#53766d"/>
+<text x="565.5" y="86" text-anchor="middle" font-size="16">Its cause is explained</text>
+<text x="24" y="175" font-size="17" font-weight="600">Let an action reveal it</text>
+<rect x="24.0" y="195" width="341.0" height="72" rx="8" fill="#e4efec" stroke="#53766d"/>
+<text x="194.5" y="231" text-anchor="middle" font-size="16">A second cup is laid</text>
+<path d="M369.0 231 H391.0" fill="none" stroke="#4b5563" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="395.0" y="195" width="341.0" height="72" rx="8" fill="#e4efec" stroke="#53766d"/>
+<text x="565.5" y="231" text-anchor="middle" font-size="16">Nobody will use it</text>
+<text x="24" y="320" font-size="17" font-weight="600">Let the present change a memory</text>
+<rect x="24.0" y="340" width="217.33333333333334" height="72" rx="8" fill="#e4efec" stroke="#53766d"/>
+<text x="132.66666666666669" y="376" text-anchor="middle" font-size="16">A happy memory</text>
+<path d="M245.33333333333334 376 H267.33333333333337" fill="none" stroke="#4b5563" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="271.33333333333337" y="340" width="217.33333333333334" height="72" rx="8" fill="#e4efec" stroke="#53766d"/>
+<text x="380.00000000000006" y="376" text-anchor="middle" font-size="16">An ordinary detail</text>
+<path d="M492.66666666666674 376 H514.6666666666667" fill="none" stroke="#4b5563" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="518.6666666666667" y="340" width="217.33333333333334" height="72" rx="8" fill="#e4efec" stroke="#53766d"/>
+<text x="627.3333333333334" y="376" text-anchor="middle" font-size="16">The absence is felt</text>
+</g></svg>
