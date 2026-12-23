@@ -1,0 +1,105 @@
+/* Warm paper distinguishes imagined passages from standard quotations. */
+:root {
+    --imagined-thought-bg: #fff3da;
+    --imagined-thought-border: #bd9550;
+}
+
+html.rust {
+    --imagined-thought-bg: #f0dfbd;
+    --imagined-thought-border: #9b743a;
+}
+
+html.coal,
+html.navy,
+html.ayu {
+    --imagined-thought-bg: #302a20;
+    --imagined-thought-border: #b58d50;
+}
+
+@media (prefers-color-scheme: dark) {
+    html:not(.js) {
+        --imagined-thought-bg: #302a20;
+        --imagined-thought-border: #b58d50;
+    }
+}
+
+/* Imagined story fragments are distinct from the author's commentary. */
+.content blockquote.imagined-thought {
+    margin: 1.7em 0;
+    padding: 0.6em 1.2em;
+    border-inline-start: 3px solid var(--imagined-thought-border);
+    background: var(--imagined-thought-bg);
+    color: var(--fg);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.15em;
+    line-height: 1.7;
+}
+
+.content blockquote.imagined-thought p {
+    margin: 0.4em 0;
+}
+
+@media (max-width: 600px) {
+    .content blockquote.imagined-thought {
+        padding-inline: 0.8em;
+        font-size: 1.08em;
+    }
+}
+
+@media print {
+    .content blockquote.imagined-thought {
+        background: transparent;
+        border-inline-start-color: #777;
+        font-size: 1.05em;
+    }
+}
+
+/* The exported diagram uses dark strokes; keep them readable in dark themes. */
+.content img[src$="/story-nodes.svg"] {
+    background: #ffffff;
+    padding: 0.75rem;
+    border-radius: 0.3rem;
+    box-sizing: border-box;
+}
+
+/* Mermaid comparison: adjacent views on wide screens, stacked on phones. */
+.content .diagram-comparison {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin: 1.5em 0;
+    padding: 1rem;
+    background: #ffffff;
+    border: 1px solid #d9dee7;
+    border-radius: 0.3rem;
+    color: #172033;
+}
+
+.content .diagram-panel {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    min-width: 0;
+}
+
+.content .diagram-label {
+    margin: 0 0 0.75rem;
+    text-align: center;
+    font-weight: 600;
+}
+
+.content .diagram-frame {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.content .diagram-frame img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 600px) {
+    .content .diagram-comparison {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
